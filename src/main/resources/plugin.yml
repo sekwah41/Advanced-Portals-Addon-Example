@@ -1,0 +1,5 @@
+name: advancedportals-example-addon
+version: '${version}'
+depend: [AdvancedPortals]
+main: org.sekwah.examplePortalAddon.ExamplePortalAddon
+api-version: '1.13'
